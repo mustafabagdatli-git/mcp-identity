@@ -13,3 +13,6 @@ htmlcov/
 *.pem
 *.json.key
 ~/.mcp-identity/
+
+# stray pipeline-workbench scaffold (not part of this repo)
+pipeline-workbench/
